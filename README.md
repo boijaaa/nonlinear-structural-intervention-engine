@@ -6,6 +6,28 @@
 
 NL-SIE は、論理条件の取り違えや記憶容量の違いが介入の選択にどう影響するかを、合成データで比較する研究用の Python パッケージです。[Structural Intervention Engine](https://github.com/boijaaa/Structural-Intervention-Engine) の初期版から分岐しました。
 
+## v0.6.0 — 関数計算のための圧縮と介入選択の十分性
+
+既知のv0.5回路文法を全列挙し、目的ごとに必要な記号数を比較しました。元の回路の完全復元には480種類、最終出力の完全再現には68種類、正しい一手（または「なし」）の選択には65種類が必要です。最後の数は特定の単一モジュール・問い合わせ条件における最小値です。
+
+48バイト制約の旧本試験90グラフに、新しい符号化方式を追加した結果です。
+
+| 保持方式 | 平均保持量 | 規則再現率 | 介入成功率 |
+|---|---:|---:|---:|
+| v0.5 構造抽象化 | 39.7B | 73.6% | 73.6% |
+| v0.6 回路番号 (index9) | 36B | 100% | 100% |
+| v0.6 真理値表番号 (function7) | 28B | 45.9% | 100% |
+
+計540グラフで再評価し、新方式は全グラフで介入成功率100%でした。v0.5の達成値は当時の符号化方式の性能であり、48バイトの限界ではありません。固定文法・デコーダ・対応表・作業領域は予算外です。介入の範囲は入力1ビット反転に限定し、未知の文法や人間の認知への一般化は未検証です。
+
+[数学的な十分性条件・最小性の検証・再現手順](experiments/functional_compression/README.md) · [全2,700行の再評価データ](experiments/functional_compression/results/replay.csv)
+
+```sh
+python experiments/functional_compression/check.py
+python experiments/functional_compression/minimum.py
+python experiments/functional_compression/codec.py --out runs/functional_compression
+```
+
 ## すぐに試す
 
 Python 3.10 以上と NumPy を使います。API キーは不要です。元の SIE と同じ Python パッケージ名 `sie` を使うため、別の仮想環境を推奨します。
@@ -17,7 +39,7 @@ python -m sie.memory_benchmark --development 6 --test 3 --replication 3 --out ru
 
 これは小規模な動作確認です。下の表と同じ設定は [再現手順](V05_README.md) にあります。
 
-## 同じ48バイトで何が変わったか
+## v0.5の従来結果（同じ48バイト）
 
 各回とも未見の90グラフで、出力を変える単一の入力操作を選びました。可能な操作がない場合の正しい判定も成功に含みます。
 
@@ -40,6 +62,7 @@ python -m sie.memory_benchmark --development 6 --test 3 --replication 3 --out ru
 | 0.3 | どの時点で介入するか | [履歴と時間](V03_README.md) |
 | 0.4 | 事前の探索はコストに見合うか | [適応的な選択](V04_README.md) |
 | 0.5 | どの論理構造を保持するか | [構造記憶](V05_README.md) |
+| 0.6 | 介入だけに必要な情報はどこまで減らせるか | [関数計算のための圧縮](experiments/functional_compression/README.md) |
 
 テストは `python -m unittest discover -s tests -v` で実行できます。
 

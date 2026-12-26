@@ -1,0 +1,3 @@
+truth tables 68 compatible pairs 6 isolated 62
+minimum intervention-only symbols 65
+achieved with 65 symbols
