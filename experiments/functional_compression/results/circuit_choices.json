@@ -1,0 +1,48 @@
+{
+  "single_module_symbols": {
+    "exact_circuit": 480,
+    "output": 68,
+    "internal_feasibility": 109,
+    "output_and_internal_feasibility": 264,
+    "output_and_all_internal_moves": 408,
+    "one_input_move_with_target": 65,
+    "input_move_no_target": 68,
+    "input_move_all_moves": 68
+  },
+  "fixed_width_bits": {
+    "exact_circuit": 9,
+    "output": 7,
+    "internal_feasibility": 7,
+    "output_and_internal_feasibility": 9,
+    "output_and_all_internal_moves": 9,
+    "one_input_move_with_target": 7,
+    "input_move_no_target": 7,
+    "input_move_all_moves": 7
+  },
+  "best_decoders_given_output_table": {
+    "input": {
+      "best_correct": 7680,
+      "total": 7680,
+      "percent": 100.0,
+      "groups": 1088,
+      "groups_without_common_answer": 0,
+      "tables_with_conflict": 0
+    },
+    "internal": {
+      "best_correct": 5604,
+      "total": 7680,
+      "percent": 72.96875,
+      "groups": 1088,
+      "groups_without_common_answer": 712,
+      "tables_with_conflict": 68
+    },
+    "existence": {
+      "best_correct": 6504,
+      "total": 7680,
+      "percent": 84.6875,
+      "groups": 1088,
+      "groups_without_common_answer": 452,
+      "tables_with_conflict": 50
+    }
+  }
+}

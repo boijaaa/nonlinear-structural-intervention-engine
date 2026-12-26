@@ -6,6 +6,20 @@
 
 NL-SIE は、論理条件の取り違えや記憶容量の違いが介入の選択にどう影響するかを、合成データで比較する研究用の Python パッケージです。[Structural Intervention Engine](https://github.com/boijaaa/Structural-Intervention-Engine) の初期版から分岐しました。
 
+## 追加実験　出力が同じ回路に、同じ手が効くか
+
+480回路を全列挙すると、通常の出力は68種類、内部ゲートを一つ反転して出力を変えられるかどうかは109種類に分かれました。**同じ記録から両方に答えるには264種類の記号が必要です。** 1回路を入力が分かる前に固定長で記録し、全16入力で正答を保証すると、個別には7ビット、両方には9ビット必要です。
+
+通常の入出力表だけを保存すると、外部入力を一つ反転する手は正しく選べます。操作対象を内部の2ゲートに限定すると、一手または「なし」を選ぶ正答率の上限は全7,680例で **72.97%** でした。
+
+[2回路の例・計算方法](experiments/functional_compression/internal_interventions.md) · [検算コード](experiments/functional_compression/verify_circuit_choices.py) · [結果のJSON](experiments/functional_compression/results/circuit_choices.json)
+
+Python 3.10以上の標準ライブラリで再現できます。
+
+```sh
+python experiments/functional_compression/verify_circuit_choices.py
+```
+
 ## v0.6.0 — 関数計算のための圧縮と介入選択の十分性
 
 既知のv0.5回路文法を全列挙し、目的ごとに必要な記号数を比較しました。元の回路の完全復元には480種類、最終出力の完全再現には68種類、正しい一手（または「なし」）の選択には65種類が必要です。最後の数は特定の単一モジュール・問い合わせ条件における最小値です。
@@ -63,6 +77,7 @@ python -m nlsie.memory_benchmark --development 6 --test 3 --replication 3 --out 
 | 0.4 | 事前の探索はコストに見合うか | [適応的な選択](V04_README.md) |
 | 0.5 | どの論理構造を保持するか | [構造記憶](V05_README.md) |
 | 0.6 | 介入だけに必要な情報はどこまで減らせるか | [関数計算のための圧縮](experiments/functional_compression/README.md) |
+| 0.6 追加実験 | 出力の予測と内部への介入に同じ記録を使えるか | [内部ゲートの反転](experiments/functional_compression/internal_interventions.md) |
 
 テストは `python -m unittest discover -s tests -v` で実行できます。
 
