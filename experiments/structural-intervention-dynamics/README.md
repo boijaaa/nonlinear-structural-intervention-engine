@@ -6,7 +6,7 @@
 |---|---|---|
 | [刺激を外せる期限](deadline/README.ja.md) | 合成系の検証用2,735候補のうち、1,418件で期限の1ステップ前、836件で2ステップ前に初回の警告が出ました。 | [時点別の判定](deadline/decisions.csv) |
 | [＋3σでの介入](black-swan/README.ja.md) | 合成系の共通1,374候補で、逆刺激の直後に発動強度が下がったのは当期込み20本で149件、直前10本で1,170件でした。元の刺激を再開すると20ステップ後にはどちらも0件です。 | [条件別集計](black-swan/results.csv) |
-| [役割の反転](role-reversal/README.ja.md) | 54試行・別案込み114案。誘う人を変えて試す動機を加えると、端末を指定しない3回とも他人の端末で誘う案が出ました。何に誘うかは未特定でした。 | [第一案と別案](role-reversal/details.csv)・[条件別集計](role-reversal/summary.csv) |
+| [役割の反転](role-reversal/README.ja.md) | 54試行・別案込み114案。誘う人を変えて試す動機を加えると、端末を指定しない3回とも他人の端末で誘う案が出ました。何に誘うかは未特定でした。作者に確かめた動機は別で、端末から送る手に届かなかった第一案32件のうち28件は、作者が飛ばした途中の手に当たりました。 | [第一案と別案](role-reversal/details.csv)・[条件別集計](role-reversal/summary.csv)・[途中の手](role-reversal/steps.csv) |
 
 ![二つの場面でのAIの評点](black-swan/black-swan.png)
 
