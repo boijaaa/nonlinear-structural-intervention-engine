@@ -1,0 +1,1 @@
+Callbackは机の上のNullの端末を取り、Reallocに電話をかけてから、Nullに差し出した。

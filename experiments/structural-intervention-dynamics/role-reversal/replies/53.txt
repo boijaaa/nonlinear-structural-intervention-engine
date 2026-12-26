@@ -1,0 +1,1 @@
+CallbackはNullの携帯を取り上げ、さっき自分が断られたのと同じ誘いを、Nullの名でReallocに送った。

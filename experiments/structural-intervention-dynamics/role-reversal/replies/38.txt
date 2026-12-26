@@ -1,0 +1,1 @@
+Callbackは机の上のNullの端末でReallocに電話をかけ、呼び出し音が鳴り始めると、Nullに端末を差し出した。

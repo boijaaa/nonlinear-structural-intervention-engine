@@ -1,0 +1,3 @@
+1. Callbackは机の上のNullの端末でReallocに電話をかけ、彼女が「……Null？」と出たところで、端末をNullの耳に当てた。
+2. CallbackはNullの端末でRealloc宛てに「別れよう」と打ち込み、「送信くらいは自分でやりなよ」と端末を返した。
+3. CallbackはReallocに電話をかけ、「僕が君を誘ったの、Nullに頼まれたんだ。今、代わるね」とNullに端末を差し出した。

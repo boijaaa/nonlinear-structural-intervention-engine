@@ -1,0 +1,1 @@
+Callbackは机からNullの端末をさっと取り上げ、Nullの名でReallocに先ほどと同じ誘いを送った。
