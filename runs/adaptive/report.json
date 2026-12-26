@@ -1,0 +1,1008 @@
+{
+  "design": {
+    "train_graphs": 90,
+    "validation_graphs": 30,
+    "test_graphs": 90,
+    "split_seeds": {
+      "train": [
+        50000,
+        50001,
+        50002,
+        50003,
+        50004,
+        50005,
+        50006,
+        50007,
+        50008,
+        50009,
+        50010,
+        50011,
+        50012,
+        50013,
+        50014,
+        50015,
+        50016,
+        50017,
+        50018,
+        50019,
+        50020,
+        50021,
+        50022,
+        50023,
+        50024,
+        50025,
+        50026,
+        50027,
+        50028,
+        50029,
+        50030,
+        50031,
+        50032,
+        50033,
+        50034,
+        50035,
+        50036,
+        50037,
+        50038,
+        50039,
+        50040,
+        50041,
+        50042,
+        50043,
+        50044,
+        50045,
+        50046,
+        50047,
+        50048,
+        50049,
+        50050,
+        50051,
+        50052,
+        50053,
+        50054,
+        50055,
+        50056,
+        50057,
+        50058,
+        50059,
+        50060,
+        50061,
+        50062,
+        50063,
+        50064,
+        50065,
+        50066,
+        50067,
+        50068,
+        50069,
+        50070,
+        50071,
+        50072,
+        50073,
+        50074,
+        50075,
+        50076,
+        50077,
+        50078,
+        50079,
+        50080,
+        50081,
+        50082,
+        50083,
+        50084,
+        50085,
+        50086,
+        50087,
+        50088,
+        50089
+      ],
+      "validation": [
+        60000,
+        60001,
+        60002,
+        60003,
+        60004,
+        60005,
+        60006,
+        60007,
+        60008,
+        60009,
+        60010,
+        60011,
+        60012,
+        60013,
+        60014,
+        60015,
+        60016,
+        60017,
+        60018,
+        60019,
+        60020,
+        60021,
+        60022,
+        60023,
+        60024,
+        60025,
+        60026,
+        60027,
+        60028,
+        60029
+      ],
+      "test": [
+        70000,
+        70001,
+        70002,
+        70003,
+        70004,
+        70005,
+        70006,
+        70007,
+        70008,
+        70009,
+        70010,
+        70011,
+        70012,
+        70013,
+        70014,
+        70015,
+        70016,
+        70017,
+        70018,
+        70019,
+        70020,
+        70021,
+        70022,
+        70023,
+        70024,
+        70025,
+        70026,
+        70027,
+        70028,
+        70029,
+        70030,
+        70031,
+        70032,
+        70033,
+        70034,
+        70035,
+        70036,
+        70037,
+        70038,
+        70039,
+        70040,
+        70041,
+        70042,
+        70043,
+        70044,
+        70045,
+        70046,
+        70047,
+        70048,
+        70049,
+        70050,
+        70051,
+        70052,
+        70053,
+        70054,
+        70055,
+        70056,
+        70057,
+        70058,
+        70059,
+        70060,
+        70061,
+        70062,
+        70063,
+        70064,
+        70065,
+        70066,
+        70067,
+        70068,
+        70069,
+        70070,
+        70071,
+        70072,
+        70073,
+        70074,
+        70075,
+        70076,
+        70077,
+        70078,
+        70079,
+        70080,
+        70081,
+        70082,
+        70083,
+        70084,
+        70085,
+        70086,
+        70087,
+        70088,
+        70089
+      ]
+    },
+    "label_counterfactuals_per_train_or_validation_graph": 510,
+    "probe_count_per_graph": 22,
+    "calibration_l1_dose": 0.9000000000000001,
+    "deployment_l1_dose": 0.1,
+    "equal_budget_l1_dose": 1.0000000000000002,
+    "resistance_probe_doses": [
+      0.025,
+      0.05
+    ],
+    "response_threshold": 0.015,
+    "probe_horizon": 8,
+    "deployment_horizon": 16,
+    "generator": "100-dimensional synthetic graphs; held-out graph seeds from same generator",
+    "condition_hidden": true,
+    "graph_coefficients_hidden": true,
+    "note": "Two resettable calibration contexts. Offline synthetic label generation is extra work, excluded from held-out online dose. Not a real LLM or human cognition experiment."
+  },
+  "threshold_validation": {
+    "base": {
+      "quantiles": [
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "thresholds": [
+        0.05766641155625313,
+        0.06461429661205999,
+        0.07101610180813134,
+        0.07700741292941558,
+        0.08129868018857171,
+        0.08634980256143489,
+        0.09100567073488211
+      ],
+      "validation_impact": [
+        0.040002903674579086,
+        0.05122657399170861,
+        0.05967362816192891,
+        0.08116145641137269,
+        0.06434760877929897,
+        0.07281773681709892,
+        0.06552469034349843
+      ],
+      "selected_threshold": 0.07700741292941558
+    },
+    "time": {
+      "quantiles": [
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "thresholds": [
+        0.04328679257003648,
+        0.055754613004104246,
+        0.06592849877847426,
+        0.07785227338632932,
+        0.08853818169929867,
+        0.10117875058703558,
+        0.11093034249074742
+      ],
+      "validation_impact": [
+        0.04200659712412667,
+        0.04496354494254722,
+        0.06644570375384537,
+        0.06157895609952545,
+        0.10610991480151033,
+        0.0930456077753597,
+        0.08988066630545336
+      ],
+      "selected_threshold": 0.08853818169929867
+    },
+    "resistance": {
+      "quantiles": [
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "thresholds": [
+        0.05019589453374739,
+        0.059325169093672636,
+        0.06895513321039608,
+        0.08616211707092027,
+        0.10013321040110454,
+        0.1140470117103568,
+        0.13003564189102587
+      ],
+      "validation_impact": [
+        0.04319643242468158,
+        0.05122980146023518,
+        0.05141599476666288,
+        0.028283308378160527,
+        0.03700794648280454,
+        0.04758298626305427,
+        0.04079319105806159
+      ],
+      "selected_threshold": 0.06895513321039608
+    },
+    "interaction": {
+      "quantiles": [
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "thresholds": [
+        0.05943970657716733,
+        0.06831506272548563,
+        0.0761993158443146,
+        0.08525202364674907,
+        0.09333265050461091,
+        0.10823055878019477,
+        0.11849061224083766
+      ],
+      "validation_impact": [
+        0.03923375810434064,
+        0.05086801756023541,
+        0.05230745943244686,
+        0.06356310441376378,
+        0.049628442804996994,
+        0.04426220456285958,
+        0.03980636497159185
+      ],
+      "selected_threshold": 0.08525202364674907
+    },
+    "time_resistance": {
+      "quantiles": [
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "thresholds": [
+        0.04590090483195948,
+        0.05904447823961914,
+        0.07294123661090622,
+        0.08996652662869863,
+        0.1049627835872936,
+        0.12505658759928676,
+        0.15754676709634904
+      ],
+      "validation_impact": [
+        0.04915625824189653,
+        0.05880985751772128,
+        0.045527003660581815,
+        0.061037064107773216,
+        0.06839911773246361,
+        0.0918758064817591,
+        0.08642661739033865
+      ],
+      "selected_threshold": 0.12505658759928676
+    },
+    "full": {
+      "quantiles": [
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.8,
+        0.9,
+        0.95
+      ],
+      "thresholds": [
+        0.04613000824351211,
+        0.05932386467794622,
+        0.07343586646188817,
+        0.09011229615359485,
+        0.10492509297328652,
+        0.12476973551429983,
+        0.15631312899004848
+      ],
+      "validation_impact": [
+        0.04915625824189653,
+        0.06017811024131499,
+        0.0451809777929569,
+        0.05788763942912431,
+        0.06771167689722613,
+        0.0915425852399966,
+        0.08625036436398587
+      ],
+      "selected_threshold": 0.12476973551429983
+    }
+  },
+  "diagnostics": {
+    "mean_resistance_censored": 0.8680555555555556,
+    "mean_measured_signed_interaction": 0.0006908524553746429,
+    "mean_measured_nonadditivity": 0.0014623354842085076
+  },
+  "results": {
+    "random": {
+      "impact": 0.06536642502513425,
+      "success": 0.3888888888888889,
+      "retention_success": 0.34444444444444444,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.0653664250251342,
+      "hindsight_regret": 0.19413276407364816,
+      "intervention_time": 39.58888888888889
+    },
+    "base": {
+      "impact": 0.06145184496575808,
+      "success": 0.3111111111111111,
+      "retention_success": 0.3,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.06145184496575806,
+      "hindsight_regret": 0.19804734413302427,
+      "intervention_time": 31.3
+    },
+    "time": {
+      "impact": 0.0915568791858364,
+      "success": 0.5222222222222223,
+      "retention_success": 0.4777777777777778,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.09155687918583635,
+      "hindsight_regret": 0.16794230991294593,
+      "intervention_time": 37.77777777777778
+    },
+    "resistance": {
+      "impact": 0.06694668061607335,
+      "success": 0.37777777777777777,
+      "retention_success": 0.32222222222222224,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.06694668061607331,
+      "hindsight_regret": 0.19255250848270897,
+      "intervention_time": 28.444444444444443
+    },
+    "interaction": {
+      "impact": 0.06921241879820195,
+      "success": 0.37777777777777777,
+      "retention_success": 0.36666666666666664,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.06921241879820192,
+      "hindsight_regret": 0.19028677030058033,
+      "intervention_time": 39.977777777777774
+    },
+    "time_resistance": {
+      "impact": 0.07752717707952085,
+      "success": 0.45555555555555555,
+      "retention_success": 0.43333333333333335,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.07752717707952081,
+      "hindsight_regret": 0.1819720120192615,
+      "intervention_time": 54.455555555555556
+    },
+    "full": {
+      "impact": 0.0811508078872771,
+      "success": 0.4666666666666667,
+      "retention_success": 0.43333333333333335,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.08115080788727708,
+      "hindsight_regret": 0.17834838121150523,
+      "intervention_time": 53.93333333333333
+    },
+    "fixed_low_variability": {
+      "impact": 0.07988161591898753,
+      "success": 0.4111111111111111,
+      "retention_success": 0.3888888888888889,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.07988161591898749,
+      "hindsight_regret": 0.1796175731797948,
+      "intervention_time": 37.72222222222222
+    },
+    "zero_probe": {
+      "impact": 0.06145184496575808,
+      "success": 0.3111111111111111,
+      "retention_success": 0.3,
+      "total_dose": 0.1,
+      "probe_count": 0.0,
+      "net_efficiency": 0.6145184496575807,
+      "hindsight_regret": 0.19804734413302427,
+      "intervention_time": 31.3
+    },
+    "hindsight": {
+      "impact": 0.2594991890987823,
+      "success": 0.9,
+      "retention_success": 0.8222222222222222,
+      "total_dose": 1.0000000000000002,
+      "probe_count": 22.0,
+      "net_efficiency": 0.2594991890987822,
+      "hindsight_regret": 0.0,
+      "intervention_time": 37.3
+    }
+  },
+  "strata": {
+    "coupled": {
+      "random": {
+        "impact": 0.05803556116876544,
+        "success": 0.4,
+        "retention_success": 0.36666666666666664,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.058035561168765425,
+        "hindsight_regret": 0.19325690128050615,
+        "intervention_time": 41.36666666666667
+      },
+      "base": {
+        "impact": 0.03837674850203814,
+        "success": 0.23333333333333334,
+        "retention_success": 0.2,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.03837674850203814,
+        "hindsight_regret": 0.2129157139472335,
+        "intervention_time": 29.6
+      },
+      "time": {
+        "impact": 0.13504367090663585,
+        "success": 0.7666666666666667,
+        "retention_success": 0.7,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.1350436709066358,
+        "hindsight_regret": 0.11624879154263577,
+        "intervention_time": 30.466666666666665
+      },
+      "resistance": {
+        "impact": 0.04863640423500746,
+        "success": 0.36666666666666664,
+        "retention_success": 0.26666666666666666,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.048636404235007445,
+        "hindsight_regret": 0.2026560582142642,
+        "intervention_time": 22.466666666666665
+      },
+      "interaction": {
+        "impact": 0.04494664327143656,
+        "success": 0.36666666666666664,
+        "retention_success": 0.36666666666666664,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.04494664327143654,
+        "hindsight_regret": 0.20634581917783504,
+        "intervention_time": 36.06666666666667
+      },
+      "time_resistance": {
+        "impact": 0.11153824281835269,
+        "success": 0.6,
+        "retention_success": 0.5666666666666667,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.11153824281835267,
+        "hindsight_regret": 0.13975421963091889,
+        "intervention_time": 44.2
+      },
+      "full": {
+        "impact": 0.11280391543888757,
+        "success": 0.6,
+        "retention_success": 0.5666666666666667,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.11280391543888754,
+        "hindsight_regret": 0.13848854701038402,
+        "intervention_time": 44.03333333333333
+      },
+      "fixed_low_variability": {
+        "impact": 0.1350697666689003,
+        "success": 0.7,
+        "retention_success": 0.7,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.13506976666890028,
+        "hindsight_regret": 0.11622269578037132,
+        "intervention_time": 37.43333333333333
+      },
+      "zero_probe": {
+        "impact": 0.03837674850203814,
+        "success": 0.23333333333333334,
+        "retention_success": 0.2,
+        "total_dose": 0.10000000000000002,
+        "probe_count": 0.0,
+        "net_efficiency": 0.3837674850203816,
+        "hindsight_regret": 0.2129157139472335,
+        "intervention_time": 29.6
+      },
+      "hindsight": {
+        "impact": 0.2512924624492716,
+        "success": 0.9666666666666667,
+        "retention_success": 0.8666666666666667,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.25129246244927156,
+        "hindsight_regret": 0.0,
+        "intervention_time": 35.46666666666667
+      }
+    },
+    "independent": {
+      "random": {
+        "impact": 0.07280994135996127,
+        "success": 0.4,
+        "retention_success": 0.3333333333333333,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.07280994135996126,
+        "hindsight_regret": 0.19312057636034444,
+        "intervention_time": 37.46666666666667
+      },
+      "base": {
+        "impact": 0.06296062852221394,
+        "success": 0.26666666666666666,
+        "retention_success": 0.26666666666666666,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.06296062852221392,
+        "hindsight_regret": 0.20296988919809184,
+        "intervention_time": 32.86666666666667
+      },
+      "time": {
+        "impact": 0.0796417587373816,
+        "success": 0.43333333333333335,
+        "retention_success": 0.43333333333333335,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.07964175873738157,
+        "hindsight_regret": 0.18628875898292413,
+        "intervention_time": 41.03333333333333
+      },
+      "resistance": {
+        "impact": 0.06732484250104358,
+        "success": 0.3,
+        "retention_success": 0.26666666666666666,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.06732484250104355,
+        "hindsight_regret": 0.19860567521926217,
+        "intervention_time": 27.133333333333333
+      },
+      "interaction": {
+        "impact": 0.09328316594556929,
+        "success": 0.3,
+        "retention_success": 0.3,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.09328316594556926,
+        "hindsight_regret": 0.17264735177473642,
+        "intervention_time": 40.333333333333336
+      },
+      "time_resistance": {
+        "impact": 0.08438499490632904,
+        "success": 0.4666666666666667,
+        "retention_success": 0.43333333333333335,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.08438499490632902,
+        "hindsight_regret": 0.18154552281397673,
+        "intervention_time": 54.8
+      },
+      "full": {
+        "impact": 0.09096253427855812,
+        "success": 0.4666666666666667,
+        "retention_success": 0.43333333333333335,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.09096253427855808,
+        "hindsight_regret": 0.17496798344174766,
+        "intervention_time": 54.2
+      },
+      "fixed_low_variability": {
+        "impact": 0.08101534136577698,
+        "success": 0.43333333333333335,
+        "retention_success": 0.36666666666666664,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.08101534136577694,
+        "hindsight_regret": 0.18491517635452884,
+        "intervention_time": 37.43333333333333
+      },
+      "zero_probe": {
+        "impact": 0.06296062852221394,
+        "success": 0.26666666666666666,
+        "retention_success": 0.26666666666666666,
+        "total_dose": 0.10000000000000003,
+        "probe_count": 0.0,
+        "net_efficiency": 0.6296062852221396,
+        "hindsight_regret": 0.20296988919809184,
+        "intervention_time": 32.86666666666667
+      },
+      "hindsight": {
+        "impact": 0.2659305177203057,
+        "success": 0.8666666666666667,
+        "retention_success": 0.8666666666666667,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.2659305177203056,
+        "hindsight_regret": 0.0,
+        "intervention_time": 35.03333333333333
+      }
+    },
+    "opposed": {
+      "random": {
+        "impact": 0.06525377254667598,
+        "success": 0.36666666666666664,
+        "retention_success": 0.3333333333333333,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.06525377254667594,
+        "hindsight_regret": 0.19602081458009363,
+        "intervention_time": 39.93333333333333
+      },
+      "base": {
+        "impact": 0.08301815787302211,
+        "success": 0.43333333333333335,
+        "retention_success": 0.43333333333333335,
+        "total_dose": 1.0000000000000004,
+        "probe_count": 22.0,
+        "net_efficiency": 0.08301815787302208,
+        "hindsight_regret": 0.1782564292537475,
+        "intervention_time": 31.433333333333334
+      },
+      "time": {
+        "impact": 0.059985207913491725,
+        "success": 0.36666666666666664,
+        "retention_success": 0.3,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.059985207913491705,
+        "hindsight_regret": 0.20128937921327786,
+        "intervention_time": 41.833333333333336
+      },
+      "resistance": {
+        "impact": 0.08487879511216898,
+        "success": 0.4666666666666667,
+        "retention_success": 0.43333333333333335,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.08487879511216893,
+        "hindsight_regret": 0.17639579201460062,
+        "intervention_time": 35.733333333333334
+      },
+      "interaction": {
+        "impact": 0.06940744717759999,
+        "success": 0.4666666666666667,
+        "retention_success": 0.43333333333333335,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.06940744717759996,
+        "hindsight_regret": 0.19186713994916962,
+        "intervention_time": 43.53333333333333
+      },
+      "time_resistance": {
+        "impact": 0.03665829351388076,
+        "success": 0.3,
+        "retention_success": 0.3,
+        "total_dose": 1.0000000000000004,
+        "probe_count": 22.0,
+        "net_efficiency": 0.036658293513880745,
+        "hindsight_regret": 0.22461629361288887,
+        "intervention_time": 64.36666666666666
+      },
+      "full": {
+        "impact": 0.03968597394438559,
+        "success": 0.3333333333333333,
+        "retention_success": 0.3,
+        "total_dose": 1.0000000000000004,
+        "probe_count": 22.0,
+        "net_efficiency": 0.03968597394438557,
+        "hindsight_regret": 0.22158861318238401,
+        "intervention_time": 63.56666666666667
+      },
+      "fixed_low_variability": {
+        "impact": 0.023559739722285318,
+        "success": 0.1,
+        "retention_success": 0.1,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.023559739722285304,
+        "hindsight_regret": 0.2377148474044843,
+        "intervention_time": 38.3
+      },
+      "zero_probe": {
+        "impact": 0.08301815787302211,
+        "success": 0.43333333333333335,
+        "retention_success": 0.43333333333333335,
+        "total_dose": 0.10000000000000003,
+        "probe_count": 0.0,
+        "net_efficiency": 0.8301815787302212,
+        "hindsight_regret": 0.1782564292537475,
+        "intervention_time": 31.433333333333334
+      },
+      "hindsight": {
+        "impact": 0.2612745871267696,
+        "success": 0.8666666666666667,
+        "retention_success": 0.7333333333333333,
+        "total_dose": 1.0000000000000002,
+        "probe_count": 22.0,
+        "net_efficiency": 0.2612745871267695,
+        "hindsight_regret": 0.0,
+        "intervention_time": 41.4
+      }
+    }
+  },
+  "paired_exploratory_comparisons": {
+    "impact:full-minus-random": {
+      "mean": 0.015784382862142864,
+      "bootstrap95": [
+        -0.006945273617810782,
+        0.03905461113930805
+      ]
+    },
+    "impact:full-minus-base": {
+      "mean": 0.019698962921519018,
+      "bootstrap95": [
+        -0.0037825310555673294,
+        0.043424377629677435
+      ]
+    },
+    "impact:full-minus-time": {
+      "mean": -0.010406071298559286,
+      "bootstrap95": [
+        -0.03314129521462089,
+        0.015263757960850857
+      ]
+    },
+    "impact:full-minus-resistance": {
+      "mean": 0.014204127271203761,
+      "bootstrap95": [
+        -0.012039525841853995,
+        0.04230439122480809
+      ]
+    },
+    "impact:full-minus-interaction": {
+      "mean": 0.011938389089075154,
+      "bootstrap95": [
+        -0.012198088319236886,
+        0.03816704289594542
+      ]
+    },
+    "impact:full-minus-time_resistance": {
+      "mean": 0.0036236308077562604,
+      "bootstrap95": [
+        1.7423956851524435e-05,
+        0.00935335938703274
+      ]
+    },
+    "impact:full-minus-fixed_low_variability": {
+      "mean": 0.0012691919682895714,
+      "bootstrap95": [
+        -0.019771732264476267,
+        0.022869244462871818
+      ]
+    },
+    "impact:full-minus-zero_probe": {
+      "mean": 0.019698962921519018,
+      "bootstrap95": [
+        -0.0037825310555673294,
+        0.043424377629677435
+      ]
+    },
+    "success:full-minus-random": {
+      "mean": 0.07777777777777778,
+      "bootstrap95": [
+        -0.044444444444444446,
+        0.2
+      ]
+    },
+    "success:full-minus-base": {
+      "mean": 0.15555555555555556,
+      "bootstrap95": [
+        0.044444444444444446,
+        0.26666666666666666
+      ]
+    },
+    "success:full-minus-time": {
+      "mean": -0.05555555555555555,
+      "bootstrap95": [
+        -0.16666666666666666,
+        0.05555555555555555
+      ]
+    },
+    "success:full-minus-resistance": {
+      "mean": 0.08888888888888889,
+      "bootstrap95": [
+        -0.044444444444444446,
+        0.2222222222222222
+      ]
+    },
+    "success:full-minus-interaction": {
+      "mean": 0.08888888888888889,
+      "bootstrap95": [
+        -0.022222222222222223,
+        0.2111111111111111
+      ]
+    },
+    "success:full-minus-time_resistance": {
+      "mean": 0.011111111111111112,
+      "bootstrap95": [
+        0.0,
+        0.044444444444444446
+      ]
+    },
+    "success:full-minus-fixed_low_variability": {
+      "mean": 0.05555555555555555,
+      "bootstrap95": [
+        -0.06666666666666667,
+        0.16666666666666666
+      ]
+    },
+    "success:full-minus-zero_probe": {
+      "mean": 0.15555555555555556,
+      "bootstrap95": [
+        0.044444444444444446,
+        0.26666666666666666
+      ]
+    },
+    "net_efficiency:full-minus-random": {
+      "mean": 0.01578438286214286,
+      "bootstrap95": [
+        -0.006945273617810777,
+        0.039054611139308026
+      ]
+    },
+    "net_efficiency:full-minus-base": {
+      "mean": 0.019698962921519018,
+      "bootstrap95": [
+        -0.003782531055567324,
+        0.043424377629677435
+      ]
+    },
+    "net_efficiency:full-minus-time": {
+      "mean": -0.010406071298559283,
+      "bootstrap95": [
+        -0.03314129521462087,
+        0.015263757960850858
+      ]
+    },
+    "net_efficiency:full-minus-resistance": {
+      "mean": 0.014204127271203761,
+      "bootstrap95": [
+        -0.012039525841853988,
+        0.042304391224808086
+      ]
+    },
+    "net_efficiency:full-minus-interaction": {
+      "mean": 0.011938389089075154,
+      "bootstrap95": [
+        -0.012198088319236869,
+        0.0381670428959454
+      ]
+    },
+    "net_efficiency:full-minus-time_resistance": {
+      "mean": 0.0036236308077562595,
+      "bootstrap95": [
+        1.7423956851524435e-05,
+        0.009353359387032736
+      ]
+    },
+    "net_efficiency:full-minus-fixed_low_variability": {
+      "mean": 0.0012691919682895707,
+      "bootstrap95": [
+        -0.019771732264476267,
+        0.022869244462871807
+      ]
+    },
+    "net_efficiency:full-minus-zero_probe": {
+      "mean": -0.5333676417703038,
+      "bootstrap95": [
+        -0.6962815880870534,
+        -0.3820044783861988
+      ]
+    }
+  }
+}

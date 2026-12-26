@@ -1,0 +1,682 @@
+{
+  "design": {
+    "cases_per_condition": 100,
+    "conditions": [
+      "coupled",
+      "independent",
+      "opposed"
+    ],
+    "start_seed": 20000,
+    "horizon": 16,
+    "dimensions": 100,
+    "eligible_times": [
+      16,
+      66
+    ],
+    "washout": 8,
+    "candidate_count": 10,
+    "budget": 1,
+    "dose": 0.1,
+    "note": "Matched seeds across conditions; engineered coupling, independent and opposed controls; no training or real cognition data."
+  },
+  "diagnostics": {
+    "coupled": {
+      "squeeze_seen": 1.0,
+      "breakout_seen": 1.0,
+      "expansion_seen": 0.98,
+      "structural_squeeze_seen": 1.0,
+      "opportunity": 1.0
+    },
+    "independent": {
+      "squeeze_seen": 1.0,
+      "breakout_seen": 1.0,
+      "expansion_seen": 0.98,
+      "structural_squeeze_seen": 1.0,
+      "opportunity": 1.0
+    },
+    "opposed": {
+      "squeeze_seen": 1.0,
+      "breakout_seen": 1.0,
+      "expansion_seen": 0.98,
+      "structural_squeeze_seen": 1.0,
+      "opportunity": 0.98
+    }
+  },
+  "results": {
+    "coupled": {
+      "first": {
+        "t": 16.0,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.0,
+        "impact": 0.053481486626172414,
+        "terminal": 0.16582169877125863,
+        "switches": 0.6,
+        "success": 0.38,
+        "retained": 0.6,
+        "retention_success": 0.38,
+        "dose": 0.1,
+        "regret": 0.23595212309061428
+      },
+      "random_time": {
+        "t": 41.15,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.32,
+        "impact": 0.1205654930734003,
+        "terminal": 0.30101604919575725,
+        "switches": 1.39,
+        "success": 0.68,
+        "retained": 1.39,
+        "retention_success": 0.68,
+        "dose": 0.1,
+        "regret": 0.1688681166433864
+      },
+      "instant_low_activity": {
+        "t": 31.42,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.78,
+        "impact": 0.22491602303034322,
+        "terminal": 0.5076634881433836,
+        "switches": 2.75,
+        "success": 0.89,
+        "retained": 2.75,
+        "retention_success": 0.89,
+        "dose": 0.09999999999999998,
+        "regret": 0.06451758668644347
+      },
+      "current_forecast": {
+        "t": 20.41,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.0,
+        "impact": 0.07232212738998878,
+        "terminal": 0.21022314664600925,
+        "switches": 0.86,
+        "success": 0.49,
+        "retained": 0.86,
+        "retention_success": 0.49,
+        "dose": 0.09999999999999998,
+        "regret": 0.2171114823267979
+      },
+      "squeeze": {
+        "t": 39.21,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.85,
+        "impact": 0.2432736159447411,
+        "terminal": 0.4947324407638616,
+        "switches": 2.79,
+        "success": 0.95,
+        "retained": 2.79,
+        "retention_success": 0.95,
+        "dose": 0.1,
+        "regret": 0.04615999377204561
+      },
+      "breakout": {
+        "t": 49.0,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.18,
+        "impact": 0.08415140037429504,
+        "terminal": 0.18638390027542137,
+        "switches": 0.87,
+        "success": 0.5,
+        "retained": 0.87,
+        "retention_success": 0.5,
+        "dose": 0.1,
+        "regret": 0.20528220934249172
+      },
+      "structural_squeeze": {
+        "t": 19.72,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.06,
+        "impact": 0.07066951331385116,
+        "terminal": 0.19845806043630806,
+        "switches": 0.77,
+        "success": 0.45,
+        "retained": 0.77,
+        "retention_success": 0.45,
+        "dose": 0.1,
+        "regret": 0.21876409640293557
+      },
+      "hindsight_time": {
+        "t": 39.71,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.94,
+        "impact": 0.28943360971678667,
+        "terminal": 0.6002786380652095,
+        "switches": 3.44,
+        "success": 1.0,
+        "retained": 3.44,
+        "retention_success": 1.0,
+        "dose": 0.1,
+        "regret": 0.0
+      }
+    },
+    "independent": {
+      "first": {
+        "t": 16.0,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.02,
+        "impact": 0.08113533441184051,
+        "terminal": 0.22535829367138147,
+        "switches": 0.95,
+        "success": 0.48,
+        "retained": 0.86,
+        "retention_success": 0.43,
+        "dose": 0.1,
+        "regret": 0.2216796589601547
+      },
+      "random_time": {
+        "t": 41.15,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.39,
+        "impact": 0.11872011067147226,
+        "terminal": 0.26856958581081014,
+        "switches": 1.33,
+        "success": 0.57,
+        "retained": 1.28,
+        "retention_success": 0.55,
+        "dose": 0.1,
+        "regret": 0.184094882700523
+      },
+      "instant_low_activity": {
+        "t": 31.42,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.42,
+        "impact": 0.12961213617282089,
+        "terminal": 0.3056668014614876,
+        "switches": 1.46,
+        "success": 0.65,
+        "retained": 1.43,
+        "retention_success": 0.63,
+        "dose": 0.09999999999999998,
+        "regret": 0.17320285719917436
+      },
+      "current_forecast": {
+        "t": 20.41,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.1,
+        "impact": 0.11386367437649678,
+        "terminal": 0.2877670696073196,
+        "switches": 1.36,
+        "success": 0.59,
+        "retained": 1.27,
+        "retention_success": 0.56,
+        "dose": 0.09999999999999998,
+        "regret": 0.18895131899549844
+      },
+      "squeeze": {
+        "t": 39.21,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.43,
+        "impact": 0.14560253627389674,
+        "terminal": 0.3246994378718051,
+        "switches": 1.68,
+        "success": 0.67,
+        "retained": 1.63,
+        "retention_success": 0.66,
+        "dose": 0.1,
+        "regret": 0.1572124570980985
+      },
+      "breakout": {
+        "t": 49.0,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.32,
+        "impact": 0.1137189329609289,
+        "terminal": 0.2350931144232635,
+        "switches": 1.18,
+        "success": 0.55,
+        "retained": 1.15,
+        "retention_success": 0.54,
+        "dose": 0.1,
+        "regret": 0.1890960604110663
+      },
+      "structural_squeeze": {
+        "t": 21.67,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.08,
+        "impact": 0.07831976021052951,
+        "terminal": 0.21887443177149804,
+        "switches": 0.94,
+        "success": 0.49,
+        "retained": 0.9,
+        "retention_success": 0.47,
+        "dose": 0.1,
+        "regret": 0.22449523316146577
+      },
+      "hindsight_time": {
+        "t": 37.36,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.95,
+        "impact": 0.3028149933719953,
+        "terminal": 0.5535236891756342,
+        "switches": 3.12,
+        "success": 0.99,
+        "retained": 3.01,
+        "retention_success": 0.94,
+        "dose": 0.1,
+        "regret": 0.0
+      }
+    },
+    "opposed": {
+      "first": {
+        "t": 16.0,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.06,
+        "impact": 0.10357974072029096,
+        "terminal": 0.2881438913921221,
+        "switches": 1.28,
+        "success": 0.62,
+        "retained": 1.11,
+        "retention_success": 0.55,
+        "dose": 0.1,
+        "regret": 0.20490682333658575
+      },
+      "random_time": {
+        "t": 41.15,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.39,
+        "impact": 0.1126943349934135,
+        "terminal": 0.24615317422673702,
+        "switches": 1.22,
+        "success": 0.61,
+        "retained": 1.15,
+        "retention_success": 0.58,
+        "dose": 0.1,
+        "regret": 0.19579222906346316
+      },
+      "instant_low_activity": {
+        "t": 31.42,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.12,
+        "impact": 0.06326591360556409,
+        "terminal": 0.1380727413357194,
+        "switches": 0.72,
+        "success": 0.39,
+        "retained": 0.69,
+        "retention_success": 0.38,
+        "dose": 0.1,
+        "regret": 0.24522065045131256
+      },
+      "current_forecast": {
+        "t": 20.32,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.25,
+        "impact": 0.15467041424410863,
+        "terminal": 0.33617275629312543,
+        "switches": 1.67,
+        "success": 0.71,
+        "retained": 1.53,
+        "retention_success": 0.67,
+        "dose": 0.09999999999999998,
+        "regret": 0.15381614981276803
+      },
+      "squeeze": {
+        "t": 39.21,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.07,
+        "impact": 0.06207733438509846,
+        "terminal": 0.18875403847129057,
+        "switches": 0.62,
+        "success": 0.36,
+        "retained": 0.59,
+        "retention_success": 0.33,
+        "dose": 0.09999999999999998,
+        "regret": 0.24640922967177828
+      },
+      "breakout": {
+        "t": 49.0,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.36,
+        "impact": 0.13547983687303167,
+        "terminal": 0.29406399660150445,
+        "switches": 1.5,
+        "success": 0.65,
+        "retained": 1.47,
+        "retention_success": 0.63,
+        "dose": 0.1,
+        "regret": 0.17300672718384505
+      },
+      "structural_squeeze": {
+        "t": 21.23,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.12,
+        "impact": 0.11172759096831761,
+        "terminal": 0.2814648444754846,
+        "switches": 1.33,
+        "success": 0.63,
+        "retained": 1.15,
+        "retention_success": 0.57,
+        "dose": 0.1,
+        "regret": 0.19675897308855902
+      },
+      "hindsight_time": {
+        "t": 35.85,
+        "triggered": 1.0,
+        "in_vulnerable_window": 0.96,
+        "impact": 0.3084865640568767,
+        "terminal": 0.5234480907452378,
+        "switches": 2.96,
+        "success": 0.96,
+        "retained": 2.87,
+        "retention_success": 0.92,
+        "dose": 0.1,
+        "regret": 0.0
+      }
+    }
+  },
+  "paired_exploratory_comparisons": {
+    "coupled:impact:squeeze-minus-random_time": {
+      "mean": 0.1227081228713408,
+      "bootstrap95": [
+        0.09821708808635878,
+        0.1461876634977042
+      ]
+    },
+    "coupled:impact:squeeze-minus-instant_low_activity": {
+      "mean": 0.018357592914397872,
+      "bootstrap95": [
+        -0.00478281229125179,
+        0.04131100202345859
+      ]
+    },
+    "coupled:impact:squeeze-minus-current_forecast": {
+      "mean": 0.17095148855475234,
+      "bootstrap95": [
+        0.1516370206808254,
+        0.1898037690860293
+      ]
+    },
+    "coupled:impact:squeeze-minus-breakout": {
+      "mean": 0.1591222155704461,
+      "bootstrap95": [
+        0.137323237534864,
+        0.17988044429317543
+      ]
+    },
+    "coupled:impact:squeeze-minus-structural_squeeze": {
+      "mean": 0.17260410263088996,
+      "bootstrap95": [
+        0.15131743803495168,
+        0.1934641862210508
+      ]
+    },
+    "coupled:success:squeeze-minus-random_time": {
+      "mean": 0.27,
+      "bootstrap95": [
+        0.17,
+        0.37
+      ]
+    },
+    "coupled:success:squeeze-minus-instant_low_activity": {
+      "mean": 0.06,
+      "bootstrap95": [
+        -0.01,
+        0.13
+      ]
+    },
+    "coupled:success:squeeze-minus-current_forecast": {
+      "mean": 0.46,
+      "bootstrap95": [
+        0.36,
+        0.56
+      ]
+    },
+    "coupled:success:squeeze-minus-breakout": {
+      "mean": 0.45,
+      "bootstrap95": [
+        0.34,
+        0.55
+      ]
+    },
+    "coupled:success:squeeze-minus-structural_squeeze": {
+      "mean": 0.5,
+      "bootstrap95": [
+        0.4,
+        0.6
+      ]
+    },
+    "coupled:in_vulnerable_window:squeeze-minus-random_time": {
+      "mean": 0.53,
+      "bootstrap95": [
+        0.41,
+        0.64
+      ]
+    },
+    "coupled:in_vulnerable_window:squeeze-minus-instant_low_activity": {
+      "mean": 0.07,
+      "bootstrap95": [
+        -0.04,
+        0.18
+      ]
+    },
+    "coupled:in_vulnerable_window:squeeze-minus-current_forecast": {
+      "mean": 0.85,
+      "bootstrap95": [
+        0.78,
+        0.91
+      ]
+    },
+    "coupled:in_vulnerable_window:squeeze-minus-breakout": {
+      "mean": 0.67,
+      "bootstrap95": [
+        0.57,
+        0.77
+      ]
+    },
+    "coupled:in_vulnerable_window:squeeze-minus-structural_squeeze": {
+      "mean": 0.79,
+      "bootstrap95": [
+        0.69,
+        0.88
+      ]
+    },
+    "independent:impact:squeeze-minus-random_time": {
+      "mean": 0.026882425602424508,
+      "bootstrap95": [
+        -0.0035548555489023762,
+        0.056025323400489706
+      ]
+    },
+    "independent:impact:squeeze-minus-instant_low_activity": {
+      "mean": 0.015990400101075868,
+      "bootstrap95": [
+        -0.008602730050473262,
+        0.03960686755015834
+      ]
+    },
+    "independent:impact:squeeze-minus-current_forecast": {
+      "mean": 0.031738861897399995,
+      "bootstrap95": [
+        -0.0017856294215711816,
+        0.06419610523234291
+      ]
+    },
+    "independent:impact:squeeze-minus-breakout": {
+      "mean": 0.03188360331296785,
+      "bootstrap95": [
+        0.006966849805239188,
+        0.057853971295729154
+      ]
+    },
+    "independent:impact:squeeze-minus-structural_squeeze": {
+      "mean": 0.06728277606336724,
+      "bootstrap95": [
+        0.03743251952723362,
+        0.09532372043016296
+      ]
+    },
+    "independent:success:squeeze-minus-random_time": {
+      "mean": 0.1,
+      "bootstrap95": [
+        -0.03,
+        0.22
+      ]
+    },
+    "independent:success:squeeze-minus-instant_low_activity": {
+      "mean": 0.02,
+      "bootstrap95": [
+        -0.09,
+        0.13
+      ]
+    },
+    "independent:success:squeeze-minus-current_forecast": {
+      "mean": 0.08,
+      "bootstrap95": [
+        -0.06,
+        0.21
+      ]
+    },
+    "independent:success:squeeze-minus-breakout": {
+      "mean": 0.12,
+      "bootstrap95": [
+        0.02,
+        0.22
+      ]
+    },
+    "independent:success:squeeze-minus-structural_squeeze": {
+      "mean": 0.18,
+      "bootstrap95": [
+        0.04,
+        0.31
+      ]
+    },
+    "independent:in_vulnerable_window:squeeze-minus-random_time": {
+      "mean": 0.04,
+      "bootstrap95": [
+        -0.1,
+        0.17
+      ]
+    },
+    "independent:in_vulnerable_window:squeeze-minus-instant_low_activity": {
+      "mean": 0.01,
+      "bootstrap95": [
+        -0.12,
+        0.14
+      ]
+    },
+    "independent:in_vulnerable_window:squeeze-minus-current_forecast": {
+      "mean": 0.33,
+      "bootstrap95": [
+        0.21,
+        0.44024999999999864
+      ]
+    },
+    "independent:in_vulnerable_window:squeeze-minus-breakout": {
+      "mean": 0.11,
+      "bootstrap95": [
+        -0.02,
+        0.23024999999999865
+      ]
+    },
+    "independent:in_vulnerable_window:squeeze-minus-structural_squeeze": {
+      "mean": 0.35,
+      "bootstrap95": [
+        0.23,
+        0.47
+      ]
+    },
+    "opposed:impact:squeeze-minus-random_time": {
+      "mean": -0.05061700060831503,
+      "bootstrap95": [
+        -0.07332588459571208,
+        -0.027374563079131664
+      ]
+    },
+    "opposed:impact:squeeze-minus-instant_low_activity": {
+      "mean": -0.00118857922046565,
+      "bootstrap95": [
+        -0.01999323942938775,
+        0.018634470845966637
+      ]
+    },
+    "opposed:impact:squeeze-minus-current_forecast": {
+      "mean": -0.0925930798590102,
+      "bootstrap95": [
+        -0.11563919310223347,
+        -0.06904432519121584
+      ]
+    },
+    "opposed:impact:squeeze-minus-breakout": {
+      "mean": -0.07340250248793324,
+      "bootstrap95": [
+        -0.09753744733536532,
+        -0.0490676929565744
+      ]
+    },
+    "opposed:impact:squeeze-minus-structural_squeeze": {
+      "mean": -0.04965025658321917,
+      "bootstrap95": [
+        -0.07264270102780446,
+        -0.026509978049151967
+      ]
+    },
+    "opposed:success:squeeze-minus-random_time": {
+      "mean": -0.25,
+      "bootstrap95": [
+        -0.37,
+        -0.13
+      ]
+    },
+    "opposed:success:squeeze-minus-instant_low_activity": {
+      "mean": -0.03,
+      "bootstrap95": [
+        -0.13,
+        0.07
+      ]
+    },
+    "opposed:success:squeeze-minus-current_forecast": {
+      "mean": -0.35,
+      "bootstrap95": [
+        -0.47,
+        -0.23
+      ]
+    },
+    "opposed:success:squeeze-minus-breakout": {
+      "mean": -0.29,
+      "bootstrap95": [
+        -0.4,
+        -0.18
+      ]
+    },
+    "opposed:success:squeeze-minus-structural_squeeze": {
+      "mean": -0.27,
+      "bootstrap95": [
+        -0.38,
+        -0.17
+      ]
+    },
+    "opposed:in_vulnerable_window:squeeze-minus-random_time": {
+      "mean": -0.32,
+      "bootstrap95": [
+        -0.43,
+        -0.21
+      ]
+    },
+    "opposed:in_vulnerable_window:squeeze-minus-instant_low_activity": {
+      "mean": -0.05,
+      "bootstrap95": [
+        -0.13,
+        0.03
+      ]
+    },
+    "opposed:in_vulnerable_window:squeeze-minus-current_forecast": {
+      "mean": -0.18,
+      "bootstrap95": [
+        -0.28,
+        -0.09
+      ]
+    },
+    "opposed:in_vulnerable_window:squeeze-minus-breakout": {
+      "mean": -0.29,
+      "bootstrap95": [
+        -0.39,
+        -0.18
+      ]
+    },
+    "opposed:in_vulnerable_window:squeeze-minus-structural_squeeze": {
+      "mean": -0.05,
+      "bootstrap95": [
+        -0.13,
+        0.03
+      ]
+    }
+  }
+}

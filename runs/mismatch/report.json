@@ -1,0 +1,189 @@
+{
+  "design": {
+    "start_seed": 10000,
+    "cases": 100,
+    "horizon": 24,
+    "dimensions": 100,
+    "candidates_per_case": 10,
+    "same_l1_dose": 0.1,
+    "full_model_has_exact_plant": false,
+    "parameter_mismatch_sd": 0.035,
+    "noise": 0,
+    "warning": "Designed synthetic graph family; not evidence of human cognition or natural phase transitions."
+  },
+  "old_energy_audit": {
+    "upper_bound": 2.802585092994046,
+    "old_threshold": 3.8,
+    "reachable": false
+  },
+  "diagnostics": {
+    "cases_with_available_switch": 40,
+    "mean_bistable_gates": 1.64,
+    "mean_interaction": 0.04154372665993653
+  },
+  "policies": {
+    "random": {
+      "impact": 0.0651325339421018,
+      "terminal": 0.1335667740755511,
+      "switches": 0.73,
+      "switch_success": 0.36,
+      "impact_regret": 0.0339686309232928,
+      "dose": 0.1,
+      "regime_jaccard": 0.2575,
+      "success_given_opportunity": 0.9,
+      "n": 100
+    },
+    "sie_v0_1": {
+      "impact": 0.09376017472927373,
+      "terminal": 0.1584066341058349,
+      "switches": 0.93,
+      "switch_success": 0.38,
+      "impact_regret": 0.005340990136120898,
+      "dose": 0.1,
+      "regime_jaccard": 0.26416666666666666,
+      "success_given_opportunity": 0.95,
+      "n": 100
+    },
+    "linearized": {
+      "impact": 0.09423774278084066,
+      "terminal": 0.15719559424854093,
+      "switches": 0.91,
+      "switch_success": 0.38,
+      "impact_regret": 0.004863422084553974,
+      "dose": 0.09999999999999996,
+      "regime_jaccard": 0.265,
+      "success_given_opportunity": 0.95,
+      "n": 100
+    },
+    "nonlinear_1step": {
+      "impact": 0.09541160521023997,
+      "terminal": 0.15835661799318343,
+      "switches": 0.92,
+      "switch_success": 0.39,
+      "impact_regret": 0.0036895596551546612,
+      "dose": 0.09999999999999996,
+      "regime_jaccard": 0.275,
+      "success_given_opportunity": 0.975,
+      "n": 100
+    },
+    "no_interaction": {
+      "impact": 0.09323167797976536,
+      "terminal": 0.16062172001656108,
+      "switches": 0.94,
+      "switch_success": 0.39,
+      "impact_regret": 0.005869486885629269,
+      "dose": 0.09999999999999998,
+      "regime_jaccard": 0.2733333333333333,
+      "success_given_opportunity": 0.975,
+      "n": 100
+    },
+    "no_energy": {
+      "impact": 0.09267924868208156,
+      "terminal": 0.15614138936883154,
+      "switches": 0.89,
+      "switch_success": 0.39,
+      "impact_regret": 0.006421916183313052,
+      "dose": 0.09999999999999996,
+      "regime_jaccard": 0.27416666666666667,
+      "success_given_opportunity": 0.975,
+      "n": 100
+    },
+    "nonlinear_full": {
+      "impact": 0.09660474266602044,
+      "terminal": 0.16335632785402485,
+      "switches": 0.95,
+      "switch_success": 0.39,
+      "impact_regret": 0.0024964221993741815,
+      "dose": 0.09999999999999996,
+      "regime_jaccard": 0.275,
+      "success_given_opportunity": 0.975,
+      "n": 100
+    }
+  },
+  "paired_comparisons": {
+    "impact:full-minus-random": {
+      "mean": 0.03147220872391862,
+      "bootstrap95": [
+        0.01983254572889152,
+        0.04458354958426226
+      ]
+    },
+    "impact:full-minus-sie_v0_1": {
+      "mean": 0.0028445679367467163,
+      "bootstrap95": [
+        0.0007558103166741074,
+        0.0053173326540611205
+      ]
+    },
+    "impact:full-minus-linearized": {
+      "mean": 0.0023669998851797917,
+      "bootstrap95": [
+        0.0006049602102302709,
+        0.004681883148163959
+      ]
+    },
+    "impact:full-minus-nonlinear_1step": {
+      "mean": 0.0011931374557804803,
+      "bootstrap95": [
+        0.00016791469098973715,
+        0.002518273985497222
+      ]
+    },
+    "impact:full-minus-no_interaction": {
+      "mean": 0.003373064686255087,
+      "bootstrap95": [
+        0.001277145331314402,
+        0.0059915451756298735
+      ]
+    },
+    "impact:full-minus-no_energy": {
+      "mean": 0.003925493983938872,
+      "bootstrap95": [
+        -0.0018648727870502672,
+        0.012666119796283563
+      ]
+    },
+    "switch_success:full-minus-random": {
+      "mean": 0.03,
+      "bootstrap95": [
+        -0.01,
+        0.08
+      ]
+    },
+    "switch_success:full-minus-sie_v0_1": {
+      "mean": 0.01,
+      "bootstrap95": [
+        0.0,
+        0.03
+      ]
+    },
+    "switch_success:full-minus-linearized": {
+      "mean": 0.01,
+      "bootstrap95": [
+        0.0,
+        0.03
+      ]
+    },
+    "switch_success:full-minus-nonlinear_1step": {
+      "mean": 0.0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ]
+    },
+    "switch_success:full-minus-no_interaction": {
+      "mean": 0.0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ]
+    },
+    "switch_success:full-minus-no_energy": {
+      "mean": 0.0,
+      "bootstrap95": [
+        -0.03,
+        0.03
+      ]
+    }
+  }
+}
