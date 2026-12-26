@@ -1,7 +1,7 @@
 import unittest
 import numpy as np
-from sie.nonlinear import energy, actions, make_case, rollout, metrics, interaction_gain, bistability_probe
-from sie.benchmark import evaluate_case
+from nlsie.nonlinear import energy, actions, make_case, rollout, metrics, interaction_gain, bistability_probe
+from nlsie.benchmark import evaluate_case
 
 class NonlinearTests(unittest.TestCase):
     def test_energy_bound(self):
@@ -23,7 +23,7 @@ class NonlinearTests(unittest.TestCase):
         np.testing.assert_array_equal(x,y)
         np.testing.assert_array_equal(rollout(p,x,actions()),rollout(q,y,actions()))
     def test_counterfactual_noop(self):
-        from sie.core import Action
+        from nlsie.core import Action
         p,x=make_case(8); a=[Action("noop",{},cost=0)]
         m=metrics(rollout(p,x,a),a)
         self.assertEqual(m["impact"][0],0)
@@ -34,7 +34,7 @@ class NonlinearTests(unittest.TestCase):
             np.testing.assert_allclose(rollout(p,x,actions(),1,mode)[0,1],p.step(x),atol=1e-9)
     def test_pair_gain_linear_control(self):
         p,x=make_case(8)
-        from sie.core import Action
+        from nlsie.core import Action
         from itertools import combinations
         a=[Action("a",{"d0":.05}),Action("b",{"d1":.05}),Action("ab",{"d0":.05,"d1":.05})]
         t=rollout(p,x,a,1,"linearized")
@@ -44,7 +44,7 @@ class NonlinearTests(unittest.TestCase):
         self.assertEqual(len(interaction_gain(p,x)),6)
         self.assertIn(bistability_probe(p,x),range(5))
     def test_locked_driver_set(self):
-        from sie.core import Action
+        from nlsie.core import Action
         p,x=make_case(8)
         with self.assertRaises(ValueError):rollout(p,x,[Action("bad",{"g0":.1})])
     def test_benchmark_invariants(self):

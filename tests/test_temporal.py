@@ -1,7 +1,7 @@
 import unittest
 import numpy as np
 from dataclasses import replace
-from sie.temporal import (Monitor,make_episode,monitor_episode,nominal_forecasts,
+from nlsie.temporal import (Monitor,make_episode,monitor_episode,nominal_forecasts,
                           actual_outcomes,online_picks,evaluate_episode,POLICIES,FIRST,LAST)
 
 class TemporalTests(unittest.TestCase):

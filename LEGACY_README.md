@@ -16,8 +16,8 @@ not a validated model of a person's cognition or an autonomous causal discovery 
 リポジトリのルートで実行:
 
 ```sh
-python -m sie.cli examples/feedback.json --budget 3 --output result.json
-python -m sie.cli examples/domain_transfer.json --budget 3
+python -m nlsie.cli examples/feedback.json --budget 3 --output result.json
+python -m nlsie.cli examples/domain_transfer.json --budget 3
 python -m unittest discover -s tests -v
 ```
 

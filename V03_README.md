@@ -10,18 +10,18 @@ ZIPを展開してフォルダー内でPowerShellを開く（Python 3.10以上�
 ```powershell
 python -m pip install numpy
 python -m unittest discover -s tests -v
-python -m sie.temporal_benchmark --cases 100 --out runs/reproduction-v03
+python -m nlsie.temporal_benchmark --cases 100 --out runs/reproduction-v03
 ```
 
 数秒～数分程度（PCによる）。API、LLM、手動アノテーション不要。
 別seedで検証する場合:
 
 ```powershell
-python -m sie.temporal_benchmark --cases 100 --start-seed 40000 --out runs/new-seeds
+python -m nlsie.temporal_benchmark --cases 100 --start-seed 40000 --out runs/new-seeds
 ```
 
 旧実験の実行方法は V02_README.md と LEGACY_README.md。
-旧v0.2のコード・集計は維持しており、`python -m sie.benchmark` でも再現可能。
+旧v0.2のコード・集計は維持しており、`python -m nlsie.benchmark` でも再現可能。
 
 ## 1. Squeeze / Breakout / Expansion
 

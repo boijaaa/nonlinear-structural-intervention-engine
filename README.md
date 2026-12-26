@@ -30,11 +30,11 @@ python experiments/functional_compression/codec.py --out runs/functional_compres
 
 ## すぐに試す
 
-Python 3.10 以上と NumPy を使います。API キーは不要です。元の SIE と同じ Python パッケージ名 `sie` を使うため、別の仮想環境を推奨します。
+Python 3.10 以上と NumPy を使います。API キーは不要です。Python パッケージ名は `nlsie` です。元の SIE（`sie`）と同じ環境に入れられます。
 
 ```sh
 python -m pip install "numpy>=1.24"
-python -m sie.memory_benchmark --development 6 --test 3 --replication 3 --out runs/demo
+python -m nlsie.memory_benchmark --development 6 --test 3 --replication 3 --out runs/demo
 ```
 
 これは小規模な動作確認です。下の表と同じ設定は [再現手順](V05_README.md) にあります。

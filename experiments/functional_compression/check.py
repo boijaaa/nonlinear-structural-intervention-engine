@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from sie import structural_memory as sm
+from nlsie import structural_memory as sm
 
 c=itertools.combinations
 p=itertools.product

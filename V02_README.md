@@ -3,7 +3,7 @@
 ## 目的
 
 過去のエントロピー臨界遷移モデルを観測・診断から介入選択へ拡張する、合成系の実験プロトタイプ。
-既存SIE v0.1.0の実装は `sie/core.py`、旧CLIは `sie/cli.py` に保存した（旧READMEは LEGACY_README.md）。
+既存SIE v0.1.0の実装は `nlsie/core.py`、旧CLIは `nlsie/cli.py` に保存した（旧READMEは LEGACY_README.md）。
 従来のグラフ伝播を対照群として実際に実行する。人間の認知の再現を証明するものではない。
 
 ### 旧モデルの修正
@@ -21,17 +21,17 @@ ZIPを展開し、展開した nl-sie-v0.2.0 フォルダーをPowerShellで開�
 ```powershell
 python -m pip install numpy
 python -m unittest discover -s tests -v
-python -m sie.benchmark --cases 100 --out runs/reproduction
+python -m nlsie.benchmark --cases 100 --out runs/reproduction
 ```
 
 モデル誤差の条件（同じ100 seed、真の閾値/相互作用/エネルギー係数を隠れた値へ変更）：
 
 ```powershell
-python -m sie.benchmark --cases 100 --mismatch 0.035 --out runs/reproduction-mismatch
+python -m nlsie.benchmark --cases 100 --mismatch 0.035 --out runs/reproduction-mismatch
 ```
 
 APIキー、LLM、手動アノテーション、ネット接続は不要（NumPyの初回インストールを除く）。
-既存CLIの動作確認: `python -m sie.cli examples/feedback.json --budget 3`。
+既存CLIの動作確認: `python -m nlsie.cli examples/feedback.json --budget 3`。
 
 ## 数理構成
 

@@ -14,7 +14,7 @@
 ```powershell
 python -m pip install numpy
 python -m unittest discover -s tests -v
-python -m sie.memory_benchmark --development 60 --test 90 --replication 90 --out runs/reproduction-v05
+python -m nlsie.memory_benchmark --development 60 --test 90 --replication 90 --out runs/reproduction-v05
 ```
 
 既に同じ設定で実行した結果を `runs/structural_memory/` に収録。APIや手動アノテーション不要。

@@ -1,10 +1,10 @@
 import unittest
 from types import SimpleNamespace
 import numpy as np
-from sie.structural_memory import (Rule,AND,OR,raw,unraw,pack_rule,unpack_rule,
+from nlsie.structural_memory import (Rule,AND,OR,raw,unraw,pack_rule,unpack_rule,
   signature,expand,infer,make_case,encode,metrics,evaluate_case,noninjective_pair,
   BUDGETS,POLICIES,REDUNDANCY,_entry_decode)
-from sie.memory_benchmark import select_codecs,add_selected
+from nlsie.memory_benchmark import select_codecs,add_selected
 
 class MemoryTests(unittest.TestCase):
     def test_codecs_roundtrip(self):

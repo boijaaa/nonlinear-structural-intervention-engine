@@ -1,8 +1,8 @@
 import json
 import unittest
 from pathlib import Path
-from sie import Action, Edge, Explorer, Model, State, Weights
-from sie.cli import load_case
+from nlsie import Action, Edge, Explorer, Model, State, Weights
+from nlsie.cli import load_case
 
 ROOT=Path(__file__).resolve().parents[1]
 

@@ -16,8 +16,8 @@ ZIPを展開したフォルダーのPowerShellで実行:
 ```powershell
 python -m pip install numpy
 python -m unittest discover -s tests -v
-python -m sie.adaptive_benchmark --train 90 --validation 30 --test 90 --out runs/reproduction-v04
-python -m sie.adaptive_holdout --source runs/reproduction-v04 --start-seed 80000 --cases 90 --out runs/reproduction-v04-holdout
+python -m nlsie.adaptive_benchmark --train 90 --validation 30 --test 90 --out runs/reproduction-v04
+python -m nlsie.adaptive_holdout --source runs/reproduction-v04 --start-seed 80000 --cases 90 --out runs/reproduction-v04-holdout
 ```
 
 API・LLM・手動アノテーション不要。すでに同じ設定の実験結果を同梱。

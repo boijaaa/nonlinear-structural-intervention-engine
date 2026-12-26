@@ -1,10 +1,10 @@
 import unittest
 import numpy as np
 from dataclasses import replace
-from sie.adaptive import (trial,observe,calibrate,features,matrix,resistance,probe,fit,stop,
+from nlsie.adaptive import (trial,observe,calibrate,features,matrix,resistance,probe,fit,stop,
                           PAIRS,PROBE_COUNT,PROBE_COST,TOTAL_COST,PROBE_DOSES,RESISTANCE_RESPONSE,
                           FEATURE_SETS,TIMES)
-from sie.adaptive_benchmark import make_record,train_models,select,evaluate_test,POLICIES
+from nlsie.adaptive_benchmark import make_record,train_models,select,evaluate_test,POLICIES
 
 class AdaptiveTests(unittest.TestCase):
     @classmethod
@@ -72,7 +72,7 @@ class AdaptiveTests(unittest.TestCase):
         self.assertEqual(self.cal.rows,c2.rows)
         np.testing.assert_allclose(self.cal.pair_signed,c2.pair_signed,equal_nan=True)
     def test_frozen_holdout_overlap_rejected(self):
-        from sie.adaptive_holdout import evaluate_frozen
+        from nlsie.adaptive_holdout import evaluate_frozen
         from tempfile import TemporaryDirectory
         from pathlib import Path
         import json
