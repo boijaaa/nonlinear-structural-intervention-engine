@@ -1,5 +1,7 @@
 # Nonlinear Structural Intervention Engine (NL-SIE)
 
+[English](README.en.md)
+
 **限られた記憶に何を残すと、あとで正しい介入を選べるでしょうか。**
 
 ある処理が「A と B の両方」を必要とするとします。A だけが成立しているとき、B を変える必要があります。「A または B」と覚えていたら、すでに条件を満たしたと判断してしまいます。
